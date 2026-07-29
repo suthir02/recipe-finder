@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Recipes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <h2>Delicious Recipes</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <button id="randomBtn">
+            <i class="fa-solid fa-dice"></i>
+            Random
+        </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Find Your Favorite Recipe</h1>
+        <p>Search thousands of delicious meals instantly.</p>
+    </section>
+
+    <!-- Recipe List -->
+    <section class="recipes">
+
+        <div id="recipeContainer" class="recipe-container">
+
+            <!-- Cards Added by JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- Recipe Popup -->
+    <div class="popup" id="recipePopup">
+
+        <div class="popup-content">
+
+            <span id="closePopup">&times;</span>
+
+            <img id="recipeImage" src="" alt="">
+
+            <h2 id="recipeTitle"></h2>
+
+            <h3>Ingredients</h3>
+
+            <ul id="ingredientsList"></ul>
+
+            <h3>Instructions</h3>
+
+            <p id="instructions"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Loading -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
